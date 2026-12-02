@@ -1,0 +1,138 @@
+[
+  {
+    "id": "092",
+    "title": "Entrada al laboratorio",
+    "subtitle": "Gabinetes y computadores a la izquierda · tablero y TV a la derecha",
+    "yaw": 0,
+    "source": "IMG_20261111_110608_00_092.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/092.jpg",
+    "thumb": "./assets/thumbs/092.jpg"
+  },
+  {
+    "id": "085",
+    "title": "Equipos y creación",
+    "subtitle": "Impresión 3D y realidad virtual",
+    "yaw": 0,
+    "source": "IMG_20261111_110230_00_085.jpg",
+    "originalSize": [
+      11904,
+      5952
+    ],
+    "viewerSize": [
+      6144,
+      3072
+    ],
+    "src": "./assets/panoramas/085.jpg",
+    "thumb": "./assets/thumbs/085.jpg"
+  },
+  {
+    "id": "087",
+    "title": "Estaciones de cómputo",
+    "subtitle": "Computadores y trabajo colaborativo",
+    "yaw": 0,
+    "source": "IMG_20261111_110326_00_087.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/087.jpg",
+    "thumb": "./assets/thumbs/087.jpg"
+  },
+  {
+    "id": "088",
+    "title": "Vista central",
+    "subtitle": "TV, tablero y zona de encuentro",
+    "yaw": 0,
+    "source": "IMG_20261111_110359_00_088.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/088.jpg",
+    "thumb": "./assets/thumbs/088.jpg"
+  },
+  {
+    "id": "089",
+    "title": "Mesa de experimentación",
+    "subtitle": "Electrónica y realidad virtual",
+    "yaw": 0,
+    "source": "IMG_20261111_110437_00_089.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/089.jpg",
+    "thumb": "./assets/thumbs/089.jpg"
+  },
+  {
+    "id": "090",
+    "title": "Zona de computadores",
+    "subtitle": "Estaciones de aprendizaje",
+    "yaw": 0,
+    "source": "IMG_20261111_110510_00_090.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/090.jpg",
+    "thumb": "./assets/thumbs/090.jpg"
+  },
+  {
+    "id": "091",
+    "title": "Robótica y construcción",
+    "subtitle": "Kits y materiales de exploración",
+    "yaw": 0,
+    "source": "IMG_20261111_110536_00_091.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/091.jpg",
+    "thumb": "./assets/thumbs/091.jpg"
+  },
+  {
+    "id": "093",
+    "title": "Zona de encuentro",
+    "subtitle": "Recorrido desde el tablero",
+    "yaw": 0,
+    "source": "IMG_20261111_110650_00_093.jpg",
+    "originalSize": [
+      3840,
+      1920
+    ],
+    "viewerSize": [
+      3840,
+      1920
+    ],
+    "src": "./assets/panoramas/093.jpg",
+    "thumb": "./assets/thumbs/093.jpg"
+  }
+]
